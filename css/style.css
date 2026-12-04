@@ -1,0 +1,32 @@
+body {
+  font-family: Arial, sans-serif;
+  max-width: 720px;
+  margin: 20px auto;
+  padding: 0 10px;
+  background: #f4f4f8;
+}
+.q {
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 12px 0;
+  box-shadow: 0 1px 3px #0002;
+}
+h3 {
+  margin: 0 0 8px;
+}
+input,
+select {
+  padding: 6px;
+  margin: 3px;
+}
+button {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+.out {
+  margin-top: 8px;
+  font-family: monospace;
+  white-space: pre-wrap;
+  color: #0a5;
+}
